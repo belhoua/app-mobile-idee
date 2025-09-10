@@ -1,0 +1,109 @@
+{
+  "appName": "Idea",
+  "appTagline": "Creative idea generator",
+  "generateButtonText": "Generate an idea",
+  "randomButtonText": "Random idea",
+  "favoritesTitle": "My Favorites",
+  "historyTitle": "History",
+  "categoriesTitle": "Categories",
+  "settingsTitle": "Settings",
+  "homeTitle": "Home",
+  "profileTitle": "Profile",
+  
+  "noIdeasMessage": "No ideas generated yet",
+  "noFavoritesMessage": "No favorites yet",
+  "ideaSavedMessage": "Idea saved to favorites",
+  "ideaRemovedMessage": "Idea removed from favorites",
+  "ideaSharedMessage": "Idea shared",
+  
+  "difficulties": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard"
+  },
+  
+  "budgets": {
+    "free": "Free",
+    "cheap": "Cheap",
+    "investment": "Investment"
+  },
+  
+  "filters": "Filters",
+  "difficulty": "Difficulty",
+  "budget": "Budget",
+  
+  "notifications": "Notifications",
+  "enableNotifications": "Enable notifications",
+  "notificationsSubtitle": "Receive reminders and ideas",
+  "dailyReminders": "Daily reminders",
+  "dailyRemindersSubtitle": "A new idea every day",
+  "weeklyReports": "Weekly reports",
+  "weeklyReportsSubtitle": "Summary of your activities",
+  
+  "appearance": "Appearance",
+  "theme": "Theme",
+  "language": "Language",
+  "systemTheme": "System",
+  "lightTheme": "Light",
+  "darkTheme": "Dark",
+  "systemThemeSubtitle": "Follow system settings",
+  "lightThemeSubtitle": "Light theme",
+  "darkThemeSubtitle": "Dark theme",
+  
+  "soundAndVibration": "Sound and Vibration",
+  "sounds": "Sounds",
+  "soundsSubtitle": "Sound effects in the app",
+  "vibration": "Vibration",
+  "vibrationSubtitle": "Haptic feedback",
+  
+  "data": "Data",
+  "exportData": "Export my data",
+  "exportDataSubtitle": "Backup your ideas",
+  "importData": "Import data",
+  "importDataSubtitle": "Restore a backup",
+  "clearData": "Clear all data",
+  "clearDataSubtitle": "Delete permanently",
+  "clearDataConfirm": "Are you sure you want to permanently delete all your data?",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "dataDeleted": "Data deleted",
+  
+  "about": "About",
+  "appVersion": "App version",
+  "privacyPolicy": "Privacy Policy",
+  "privacyPolicySubtitle": "Read our terms",
+  "termsOfService": "Terms of Service",
+  "termsOfServiceSubtitle": "Read our terms",
+  "contactUs": "Contact Us",
+  "contactUsSubtitle": "Support and feedback",
+  
+  "search": "Search",
+  "searchPlaceholder": "Search for ideas...",
+  "searchResults": "Search results",
+  "noSearchResults": "No results found",
+  
+  "generating": "Generating...",
+  "generatedIdea": "Generated idea",
+  "newIdea": "New idea",
+  "close": "Close",
+  
+  "features": "Features",
+  "creativeMode": "Creative Mode",
+  "creativeModeSubtitle": "Generate random ideas",
+  "notificationsEnabled": "Notifications enabled",
+  "darkMode": "Dark Mode",
+  "darkModeSubtitle": "Protect your eyes",
+  
+  "popularIdeas": "Popular ideas",
+  "seeAll": "See all",
+  "personalizeExperience": "Personalize your experience",
+  
+  "stats": {
+    "generatedIdeas": "Generated ideas",
+    "favorites": "Favorites",
+    "categories": "Categories",
+    "thisWeek": "this week",
+    "new": "new",
+    "allExplored": "All explored"
+  }
+} 

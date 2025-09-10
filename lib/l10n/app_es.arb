@@ -1,0 +1,109 @@
+{
+  "appName": "Idea",
+  "appTagline": "Generador de ideas creativas",
+  "generateButtonText": "Generar una idea",
+  "randomButtonText": "Idea aleatoria",
+  "favoritesTitle": "Mis Favoritos",
+  "historyTitle": "Historial",
+  "categoriesTitle": "Categorías",
+  "settingsTitle": "Configuración",
+  "homeTitle": "Inicio",
+  "profileTitle": "Perfil",
+  
+  "noIdeasMessage": "Ninguna idea generada aún",
+  "noFavoritesMessage": "Ningún favorito aún",
+  "ideaSavedMessage": "Idea guardada en favoritos",
+  "ideaRemovedMessage": "Idea removida de favoritos",
+  "ideaSharedMessage": "Idea compartida",
+  
+  "difficulties": {
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil"
+  },
+  
+  "budgets": {
+    "free": "Gratis",
+    "cheap": "Barato",
+    "investment": "Inversión"
+  },
+  
+  "filters": "Filtros",
+  "difficulty": "Dificultad",
+  "budget": "Presupuesto",
+  
+  "notifications": "Notificaciones",
+  "enableNotifications": "Activar notificaciones",
+  "notificationsSubtitle": "Recibir recordatorios e ideas",
+  "dailyReminders": "Recordatorios diarios",
+  "dailyRemindersSubtitle": "Una nueva idea cada día",
+  "weeklyReports": "Reportes semanales",
+  "weeklyReportsSubtitle": "Resumen de tus actividades",
+  
+  "appearance": "Apariencia",
+  "theme": "Tema",
+  "language": "Idioma",
+  "systemTheme": "Sistema",
+  "lightTheme": "Claro",
+  "darkTheme": "Oscuro",
+  "systemThemeSubtitle": "Seguir configuración del sistema",
+  "lightThemeSubtitle": "Tema claro",
+  "darkThemeSubtitle": "Tema oscuro",
+  
+  "soundAndVibration": "Sonido y Vibración",
+  "sounds": "Sonidos",
+  "soundsSubtitle": "Efectos de sonido en la app",
+  "vibration": "Vibración",
+  "vibrationSubtitle": "Retroalimentación háptica",
+  
+  "data": "Datos",
+  "exportData": "Exportar mis datos",
+  "exportDataSubtitle": "Respaldar tus ideas",
+  "importData": "Importar datos",
+  "importDataSubtitle": "Restaurar una copia de seguridad",
+  "clearData": "Borrar todos los datos",
+  "clearDataSubtitle": "Eliminar permanentemente",
+  "clearDataConfirm": "¿Estás seguro de que quieres eliminar permanentemente todos tus datos?",
+  "cancel": "Cancelar",
+  "delete": "Eliminar",
+  "dataDeleted": "Datos eliminados",
+  
+  "about": "Acerca de",
+  "appVersion": "Versión de la app",
+  "privacyPolicy": "Política de Privacidad",
+  "privacyPolicySubtitle": "Leer nuestros términos",
+  "termsOfService": "Términos de Servicio",
+  "termsOfServiceSubtitle": "Leer nuestros términos",
+  "contactUs": "Contáctanos",
+  "contactUsSubtitle": "Soporte y comentarios",
+  
+  "search": "Buscar",
+  "searchPlaceholder": "Buscar ideas...",
+  "searchResults": "Resultados de búsqueda",
+  "noSearchResults": "No se encontraron resultados",
+  
+  "generating": "Generando...",
+  "generatedIdea": "Idea generada",
+  "newIdea": "Nueva idea",
+  "close": "Cerrar",
+  
+  "features": "Características",
+  "creativeMode": "Modo Creativo",
+  "creativeModeSubtitle": "Genera ideas aleatorias",
+  "notificationsEnabled": "Notificaciones activadas",
+  "darkMode": "Modo Oscuro",
+  "darkModeSubtitle": "Protege tus ojos",
+  
+  "popularIdeas": "Ideas populares",
+  "seeAll": "Ver todo",
+  "personalizeExperience": "Personaliza tu experiencia",
+  
+  "stats": {
+    "generatedIdeas": "Ideas generadas",
+    "favorites": "Favoritos",
+    "categories": "Categorías",
+    "thisWeek": "esta semana",
+    "new": "nuevos",
+    "allExplored": "Todas exploradas"
+  }
+} 
